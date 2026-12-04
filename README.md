@@ -35,3 +35,9 @@ python -m pip install -r requirements.txt
 Öppna sedan `health_study.ipynb` och välj `.venv` som kernel. Klicka på Restart och sedan Run All för att köra allt från början.
 
 Datan ligger i `data/health_study_dataset.csv`. Jag använder seed 42 så att simuleringen ger samma resultat när den körs från början.
+
+## Del 2
+
+Här har jag flyttat statistikberäkningen till en funktion i `health_analyzer.py` och skapat klassen `HealthAnalyzer` som använder den. Funktionen och klassen har docstrings som förklarar vad de gör.
+
+Jag har också undersökt sambandet mellan ålder och blodtryck med linjär regression i NumPy. Resultatet visas i ett nytt diagram med deltagarnas värden och en regressionslinje.
